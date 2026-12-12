@@ -28,3 +28,6 @@
 -- 數學意義：若 P 為真且 Q 為真，則 Q 且 P 也為真
 theorem and_swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
   exact ⟨h.right, h.left⟩
+
+```
+使用:https://share.gemini.google/WCAtOK1n6UlX
