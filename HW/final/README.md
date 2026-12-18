@@ -3,6 +3,6 @@
 第幾週 |  習題內容 | 有上課且準時繳交 |  補交 |  附上請假證明 | 作業連結
 -------|----------|--------------------|------|---------------|-------------
 11         |   蒙地卡羅隨機法|   是 |   | | [習題11](https://github.com/s111310532/alg/tree/main/HW/10) | 
-12         |  解說本週上課的計算理論內容  |   否|   | |[習題12](https://github.com/s111310532/alg/tree/main/HW/12)|
+12         |  解說本週上課的計算理論內容  |   否|  是 | |[習題12](https://github.com/s111310532/alg/tree/main/HW/12)|
 13         |  用 AI 和 minilib ，學習 lean 數學證明  |   否 | 是  ||[習題13](https://github.com/s111310532/alg/tree/main/HW/13)|
 14         | 用 lean 做一個專案 | 是 |   |  |  [習題14](https://github.com/s111310532/alg/tree/main/HW/14)|
